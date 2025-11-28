@@ -1,0 +1,36 @@
+﻿using SQLite;
+
+namespace Badere.AM.UserManager
+{
+    public class UserRepository
+    {
+        private readonly SQLiteConnection _connection;
+        public UserRepository()
+        {
+            string databasePath = Path.Combine(
+                Environment.GetFolderPath(
+                    Environment.SpecialFolder.MyDocuments),
+                "UserData.db");
+
+            _connection = new SQLiteConnection(databasePath);
+            _connection.CreateTable<UserModel>();
+        }
+
+        public bool Add(string username, string email, string password)
+        {
+            UserModel userModel = new UserModel
+            {
+                Username = username,
+                Email = email,
+                Password = password
+            };
+            _connection.Insert(userModel);
+
+            return true;
+        }
+        public List<UserModel> GetAll()
+        {
+            return _connection.Table<UserModel>().ToList();
+        }
+    }
+}
