@@ -110,7 +110,7 @@
             btnSave.Location = new Point(205, 172);
             btnSave.Margin = new Padding(2, 1, 2, 1);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(104, 22);
+            btnSave.Size = new Size(104, 32);
             btnSave.TabIndex = 6;
             btnSave.Text = "Save";
             btnSave.UseVisualStyleBackColor = false;
@@ -131,7 +131,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.WhiteSmoke;
+            BackColor = Color.LightGray;
             ClientSize = new Size(342, 226);
             Controls.Add(label4);
             Controls.Add(btnSave);
@@ -145,6 +145,7 @@
             Name = "CreateForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Create User";
+
             ResumeLayout(false);
             PerformLayout();
         }

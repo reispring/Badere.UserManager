@@ -44,9 +44,10 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Lucida Console", 19.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(12, 26);
+            label4.Location = new Point(6, 12);
+            label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
-            label4.Size = new Size(419, 53);
+            label4.Size = new Size(216, 27);
             label4.TabIndex = 11;
             label4.Text = "User Details";
             // 
@@ -54,9 +55,10 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Lucida Console", 12F, FontStyle.Bold);
-            label3.Location = new Point(59, 356);
+            label3.Location = new Point(32, 167);
+            label3.Margin = new Padding(2, 0, 2, 0);
             label3.Name = "label3";
-            label3.Size = new Size(194, 32);
+            label3.Size = new Size(106, 16);
             label3.TabIndex = 10;
             label3.Text = "Password:";
             // 
@@ -64,9 +66,10 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Lucida Console", 12F, FontStyle.Bold);
-            label2.Location = new Point(59, 274);
+            label2.Location = new Point(32, 128);
+            label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(194, 32);
+            label2.Size = new Size(106, 16);
             label2.TabIndex = 9;
             label2.Text = "Username:";
             // 
@@ -74,9 +77,10 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Lucida Console", 12F, FontStyle.Bold);
-            label1.Location = new Point(40, 190);
+            label1.Location = new Point(22, 89);
+            label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(214, 32);
+            label1.Size = new Size(117, 16);
             label1.TabIndex = 8;
             label1.Text = "Full Name:";
             // 
@@ -84,9 +88,10 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Lucida Console", 12F, FontStyle.Bold);
-            label5.Location = new Point(97, 117);
+            label5.Location = new Point(52, 55);
+            label5.Margin = new Padding(2, 0, 2, 0);
             label5.Name = "label5";
-            label5.Size = new Size(154, 32);
+            label5.Size = new Size(84, 16);
             label5.TabIndex = 12;
             label5.Text = "UserID:";
             // 
@@ -94,41 +99,45 @@
             // 
             lblUserId.AutoSize = true;
             lblUserId.Font = new Font("Lucida Console", 12F);
-            lblUserId.Location = new Point(265, 117);
+            lblUserId.Location = new Point(143, 55);
+            lblUserId.Margin = new Padding(2, 0, 2, 0);
             lblUserId.Name = "lblUserId";
-            lblUserId.Size = new Size(223, 32);
+            lblUserId.Size = new Size(87, 16);
             lblUserId.TabIndex = 16;
-            lblUserId.Text = "12012010102";
+            lblUserId.Text = "43400240";
             // 
             // lblPassword
             // 
             lblPassword.AutoSize = true;
             lblPassword.Font = new Font("Lucida Console", 12F);
-            lblPassword.Location = new Point(265, 356);
+            lblPassword.Location = new Point(143, 167);
+            lblPassword.Margin = new Padding(2, 0, 2, 0);
             lblPassword.Name = "lblPassword";
-            lblPassword.Size = new Size(166, 32);
+            lblPassword.Size = new Size(87, 16);
             lblPassword.TabIndex = 15;
-            lblPassword.Text = "passw0rd";
+            lblPassword.Text = "password";
             // 
             // lblUsername
             // 
             lblUsername.AutoSize = true;
             lblUsername.Font = new Font("Lucida Console", 12F);
-            lblUsername.Location = new Point(265, 274);
+            lblUsername.Location = new Point(143, 128);
+            lblUsername.Margin = new Padding(2, 0, 2, 0);
             lblUsername.Name = "lblUsername";
-            lblUsername.Size = new Size(204, 32);
+            lblUsername.Size = new Size(137, 16);
             lblUsername.TabIndex = 14;
-            lblUsername.Text = "junedelmar";
+            lblUsername.Text = "andreimartina";
             // 
             // lblFullName
             // 
             lblFullName.AutoSize = true;
             lblFullName.Font = new Font("Lucida Console", 12F);
-            lblFullName.Location = new Point(265, 190);
+            lblFullName.Location = new Point(143, 89);
+            lblFullName.Margin = new Padding(2, 0, 2, 0);
             lblFullName.Name = "lblFullName";
-            lblFullName.Size = new Size(413, 32);
+            lblFullName.Size = new Size(217, 16);
             lblFullName.TabIndex = 13;
-            lblFullName.Text = "June Delmar Labitoria";
+            lblFullName.Text = "Andrei Martina Badere";
             // 
             // button1
             // 
@@ -138,19 +147,20 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Lucida Console", 10.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.WhiteSmoke;
-            button1.Location = new Point(251, 425);
+            button1.Location = new Point(135, 199);
+            button1.Margin = new Padding(2, 1, 2, 1);
             button1.Name = "button1";
-            button1.Size = new Size(194, 64);
+            button1.Size = new Size(104, 30);
             button1.TabIndex = 17;
             button1.Text = "Close";
             button1.UseVisualStyleBackColor = false;
             // 
             // DetailsForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.WhiteSmoke;
-            ClientSize = new Size(711, 501);
+            BackColor = Color.LightGray;
+            ClientSize = new Size(383, 235);
             Controls.Add(button1);
             Controls.Add(lblUserId);
             Controls.Add(lblPassword);
@@ -161,6 +171,7 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
+            Margin = new Padding(2, 1, 2, 1);
             Name = "DetailsForm";
             Text = "DetailsForm";
             ResumeLayout(false);

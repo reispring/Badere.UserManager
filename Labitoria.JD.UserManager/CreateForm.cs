@@ -17,14 +17,14 @@ namespace Labitoria.JD.UserManager
 
             bool isInvalidInput = (string.IsNullOrWhiteSpace(email))
                 || (string.IsNullOrWhiteSpace(username))
-                || (string.IsNullOrWhiteSpace(password));   
+                || (string.IsNullOrWhiteSpace(password));
 
             if (isInvalidInput)
-            {             
+            {
                 MessageBox.Show("Please fill in all fields.",
-                    "Validation Error", MessageBoxButtons.OK, 
+                    "Validation Error", MessageBoxButtons.OK,
                     MessageBoxIcon.Warning);
-                
+
             }
 
             else
@@ -32,15 +32,16 @@ namespace Labitoria.JD.UserManager
                 UserRepository repository = new UserRepository();
                 bool isUserAdded = repository.Add(username, email, password);
 
-                if(isUserAdded)
+                if (isUserAdded)
                 {
                     MessageBox.Show("User created successfully.",
-                        "Success", MessageBoxButtons.OK, 
+                        "Success", MessageBoxButtons.OK,
                         MessageBoxIcon.Information);
 
                     this.Close();
                 }
             }
         }
+
     }
 }

@@ -40,7 +40,7 @@
             // 
             dgViewUsers.BackgroundColor = SystemColors.ButtonHighlight;
             dgViewUsers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgViewUsers.Location = new Point(6, 95);
+            dgViewUsers.Location = new Point(6, 125);
             dgViewUsers.Margin = new Padding(2, 1, 2, 1);
             dgViewUsers.Name = "dgViewUsers";
             dgViewUsers.RowHeadersWidth = 82;
@@ -69,7 +69,7 @@
             btnSave.Location = new Point(320, 60);
             btnSave.Margin = new Padding(2, 1, 2, 1);
             btnSave.Name = "btnSave";
-            btnSave.Size = new Size(104, 22);
+            btnSave.Size = new Size(104, 33);
             btnSave.TabIndex = 9;
             btnSave.Text = "New";
             btnSave.UseVisualStyleBackColor = false;
@@ -83,7 +83,7 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Lucida Console", 10.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.WhiteSmoke;
-            button1.Location = new Point(160, 280);
+            button1.Location = new Point(163, 319);
             button1.Margin = new Padding(2, 1, 2, 1);
             button1.Name = "button1";
             button1.Size = new Size(104, 30);
@@ -102,7 +102,7 @@
             btnRefresh.Location = new Point(212, 60);
             btnRefresh.Margin = new Padding(2, 1, 2, 1);
             btnRefresh.Name = "btnRefresh";
-            btnRefresh.Size = new Size(104, 22);
+            btnRefresh.Size = new Size(104, 33);
             btnRefresh.TabIndex = 11;
             btnRefresh.Text = "Refresh";
             btnRefresh.UseVisualStyleBackColor = false;
@@ -112,7 +112,8 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(431, 326);
+            BackColor = Color.LightGray;
+            ClientSize = new Size(431, 359);
             Controls.Add(btnRefresh);
             Controls.Add(button1);
             Controls.Add(btnSave);
